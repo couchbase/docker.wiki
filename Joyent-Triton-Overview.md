@@ -45,3 +45,5 @@ docker run -d couchbase/server
 ```
 
 Just remember to also specify `-P` for one or two nodes so you can connect to port 8091 for the Admin Console.
+
+For more details on setup, see [[Running a Couchbase cluster on Joyent Triton]]
