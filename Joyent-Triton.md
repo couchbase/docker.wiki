@@ -1,2 +1,2 @@
 * [[Joyent Triton Overview]]
-* [[Running a Couchbase cluster on Joyent Triton]]]
+* [[Running a Couchbase cluster on Joyent Triton]]
