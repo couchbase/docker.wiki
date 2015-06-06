@@ -387,6 +387,8 @@ $ sdc-getmachine <machine_id> | json -aH ips | json -aH | egrep "10\.|192\.”
 
 ## References
 
+* [Joyent Blog - Deploying Couchbase clusters the easy way with Triton and Docker](https://www.joyent.com/blog/couchbase-in-docker-containers)
+
 * [Latest version of this post](http://tleyden.github.io/blog/2015/05/05/running-couchbase-server-under-docker-on-joyent/)
 
 * [Native Docker API vs Joyent Triton API](https://github.com/joyent/sdc-docker/blob/master/docs/divergence.md)
